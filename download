@@ -1,9 +1,0 @@
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-rerun/
-.DS_Store
-.idea/
-.vscode/
